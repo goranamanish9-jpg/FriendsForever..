@@ -1,0 +1,1002 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>💖 Happy Friendship Day Cutie 💖</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+
+background:linear-gradient(135deg,#ffdde1,#ee9ca7);
+
+overflow:hidden;
+
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+}
+
+/* Intro */
+
+#intro{
+
+position:fixed;
+
+width:100%;
+
+height:100%;
+
+background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+z-index:999;
+
+transition:1s;
+
+}
+
+#intro h1{
+
+font-size:42px;
+
+color:white;
+
+text-shadow:0 5px 20px rgba(0,0,0,.2);
+
+}
+
+#intro h2{
+
+color:white;
+
+margin-top:15px;
+
+font-weight:400;
+
+}
+
+#startBtn{
+
+margin-top:40px;
+
+padding:15px 35px;
+
+border:none;
+
+border-radius:50px;
+
+font-size:22px;
+
+background:white;
+
+color:#ff4f81;
+
+cursor:pointer;
+
+box-shadow:0 15px 35px rgba(0,0,0,.2);
+
+transition:.4s;
+
+}
+
+#startBtn:hover{
+
+transform:scale(1.08);
+
+}
+
+/* Music */
+
+#musicBtn{
+
+position:fixed;
+
+top:20px;
+
+right:20px;
+
+width:55px;
+
+height:55px;
+
+border-radius:50%;
+
+background:white;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+font-size:24px;
+
+cursor:pointer;
+
+box-shadow:0 10px 25px rgba(0,0,0,.2);
+
+z-index:100;
+
+}
+
+/* Envelope */
+
+.container{
+
+display:none;
+
+text-align:center;
+
+}
+
+.envelope{
+
+width:320px;
+
+height:210px;
+
+background:#ff5f8d;
+
+margin:auto;
+
+position:relative;
+
+cursor:pointer;
+
+border-radius:8px;
+
+box-shadow:0 20px 40px rgba(0,0,0,.25);
+
+transition:.6s;
+
+}
+
+.envelope:hover{
+
+transform:translateY(-10px);
+
+}
+
+.flap{
+
+position:absolute;
+
+width:100%;
+
+height:100px;
+
+background:#ff7aa5;
+
+clip-path:polygon(0 0,50% 100%,100% 0);
+
+top:0;
+
+left:0;
+
+transition:.7s;
+
+transform-origin:top;
+
+}
+
+.message{
+
+display:none;
+
+margin-top:30px;
+
+background:rgba(255,255,255,.2);
+
+padding:25px;
+
+width:90%;
+
+max-width:420px;
+
+border-radius:20px;
+
+backdrop-filter:blur(15px);
+
+color:white;
+
+font-size:18px;
+
+line-height:1.8;
+
+box-shadow:0 15px 40px rgba(0,0,0,.15);
+
+}
+
+.nextBtn{
+
+margin-top:25px;
+
+padding:12px 30px;
+
+border:none;
+
+border-radius:40px;
+
+background:white;
+
+color:#ff4f81;
+
+font-size:18px;
+
+cursor:pointer;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div id="musicBtn">🎵</div>
+
+<audio id="bgMusic" loop>
+<source src="Badtameez Dil Yeh Jawaani Hai Deewani 128 Kbps.mp3" type="audio/mpeg">
+</audio>
+
+<div id="intro">
+
+<h1>💖 Happy Friendship Day 💖</h1>
+
+<h2>For My Cutie ❤️</h2>
+
+<button id="startBtn">Open My Heart 💌</button>
+
+</div>
+
+<div class="container" id="page1">
+
+<div class="envelope" onclick="openEnvelope()">
+
+<div class="flap" id="flap"></div>
+
+</div>
+
+<div class="message" id="msg">
+
+<h2>💌 Envelope 1</h2>
+
+<p>
+
+Hi Cutie ❤️<br><br>
+
+Happy Friendship Day... 🌸<br><br>
+
+Smile karna mat bhoolna...<br>
+
+Tum smile karti ho toh mera din automatically better ho jata hai. 🫶😂
+
+</p>
+
+<button class="nextBtn">Next ➜</button>
+
+</div>
+
+</div>
+<!-- ======================
+     ENVELOPES 2–6
+====================== -->
+
+<div class="container" id="page2">
+
+<div class="envelope" onclick="openEnvelope2()">
+<div class="flap" id="flap2"></div>
+</div>
+
+<div class="message" id="msg2">
+
+<h2>💌 Envelope 2</h2>
+
+<p>
+
+🤫 Secret...
+
+Pata hai...
+
+Main sabse baat kar leta hoon...
+
+Lekin...
+
+Jiski notification dekhkar automatically smile aa jaaye...
+
+Wo sirf tum ho. ❤️😂
+
+</p>
+
+<button class="nextBtn" onclick="nextPage(3)">
+Next ➜
+</button>
+
+</div>
+
+</div>
+
+<div class="container" id="page3">
+
+<div class="envelope" onclick="openEnvelope3()">
+<div class="flap" id="flap3"></div>
+</div>
+
+<div class="message" id="msg3">
+
+<h2>💌 Envelope 3</h2>
+
+<p>
+
+😂 Complaint Hai...
+
+Tum itni cute kyun ho?
+
+Kabhi drama...
+
+Kabhi attitude...
+
+Kabhi overthinking...
+
+Aur phir bhi...
+
+Favourite tum hi ho. 💖
+
+</p>
+
+<button class="nextBtn" onclick="nextPage(4)">
+Next ➜
+</button>
+
+</div>
+
+</div>
+
+<div class="container" id="page4">
+
+<div class="envelope" onclick="openEnvelope4()">
+<div class="flap" id="flap4"></div>
+</div>
+
+<div class="message" id="msg4">
+
+<h2>💌 Envelope 4</h2>
+
+<p>
+
+Confession Time...
+
+Main flirt bahut karta hoon...
+
+Lekin...
+
+Tumhare saath bakchodi karne ka alag hi maza hai. 😂❤️
+
+Promise...
+
+Kabhi boring nahi hone dunga.
+
+</p>
+
+<button class="nextBtn" onclick="nextPage(5)">
+Next ➜
+</button>
+
+</div>
+
+</div>
+
+<div class="container" id="page5">
+
+<div class="envelope" onclick="openEnvelope5()">
+<div class="flap" id="flap5"></div>
+</div>
+
+<div class="message" id="msg5">
+
+<h2>💌 Envelope 5</h2>
+
+<p>
+
+🔮 Future Prediction...
+
+10 saal baad...
+
+Main:
+
+"Oye Cutie 😂"
+
+Tum:
+
+"Pagal...
+Abhi bhi nahi sudhra?"
+
+Aur hum dono fir hass rahe honge. ❤️
+
+</p>
+
+<button class="nextBtn" onclick="nextPage(6)">
+Next ➜
+</button>
+
+</div>
+
+</div>
+
+<div class="container" id="page6">
+
+<div class="envelope" onclick="openEnvelope6()">
+<div class="flap" id="flap6"></div>
+</div>
+
+<div class="message" id="msg6">
+
+<h2>❤️ Final Letter ❤️</h2>
+
+<p>
+
+Dost bahut aaye...
+
+Bahut gaye...
+
+Par tumhare jaisa...
+
+Koi nahi mila.
+
+Thank you...
+
+Har smile ke liye...
+
+Har fight ke liye...
+
+Har support ke liye...
+
+Aur...
+
+Lifetime meri favourite notification rehne ke liye. ❤️🫶
+
+Happy Friendship Day Cutie 🌸
+
+Forever,
+
+❤️ Manii ❤️
+
+</p>
+
+<button class="nextBtn" onclick="showEnding()">
+Finish ❤️
+</button>
+
+</div>
+
+</div>
+<script>
+
+let music=document.getElementById("bgMusic");
+
+let pages=[
+"page1",
+"page2",
+"page3",
+"page4",
+"page5",
+"page6"
+];
+
+document.getElementById("startBtn").onclick=function(){
+
+document.getElementById("intro").style.opacity="0";
+
+setTimeout(()=>{
+
+document.getElementById("intro").style.display="none";
+
+document.getElementById("page1").style.display="block";
+
+},800);
+
+music.play();
+
+}
+
+document.getElementById("musicBtn").onclick=function(){
+
+if(music.paused){
+
+music.play();
+
+this.innerHTML="🎵";
+
+}else{
+
+music.pause();
+
+this.innerHTML="🔇";
+
+}
+
+}
+
+function openEnvelope(){
+
+document.getElementById("flap").style.transform="rotateX(180deg)";
+
+setTimeout(()=>{
+
+document.getElementById("msg").style.display="block";
+
+},700);
+
+}
+
+function openEnvelope2(){
+
+document.getElementById("flap2").style.transform="rotateX(180deg)";
+
+setTimeout(()=>{
+
+document.getElementById("msg2").style.display="block";
+
+},700);
+
+}
+
+function openEnvelope3(){
+
+document.getElementById("flap3").style.transform="rotateX(180deg)";
+
+setTimeout(()=>{
+
+document.getElementById("msg3").style.display="block";
+
+},700);
+
+}
+
+function openEnvelope4(){
+
+document.getElementById("flap4").style.transform="rotateX(180deg)";
+
+setTimeout(()=>{
+
+document.getElementById("msg4").style.display="block";
+
+},700);
+
+}
+
+function openEnvelope5(){
+
+document.getElementById("flap5").style.transform="rotateX(180deg)";
+
+setTimeout(()=>{
+
+document.getElementById("msg5").style.display="block";
+
+},700);
+
+}
+
+function openEnvelope6(){
+
+document.getElementById("flap6").style.transform="rotateX(180deg)";
+
+setTimeout(()=>{
+
+document.getElementById("msg6").style.display="block";
+
+},700);
+
+}
+
+function nextPage(n){
+
+pages.forEach(id=>{
+
+document.getElementById(id).style.display="none";
+
+});
+
+document.getElementById("page"+n).style.display="block";
+
+}
+
+function showEnding(){
+
+document.body.innerHTML=`
+
+<div style="
+
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+flex-direction:column;
+
+background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+
+color:white;
+
+text-align:center;
+
+">
+
+<h1 style="font-size:55px;">❤️ Forever Friends ❤️</h1>
+
+<h2 style="margin-top:20px;">Manii ❤️ Cutie</h2>
+
+<p style="margin-top:25px;font-size:22px;max-width:600px;">
+
+Dost bahut aaye...
+
+Bahut gaye...
+
+Lekin tum...
+
+Hamesha meri favourite insaan rahogi. 🫶
+
+</p>
+
+<h3 style="margin-top:40px;">
+
+Happy Friendship Day ❤️
+
+</h3>
+
+</div>
+
+`;
+
+createHearts();
+
+}
+
+function createHearts(){
+
+setInterval(()=>{
+
+let h=document.createElement("div");
+
+h.innerHTML=["💖","💕","❤️","🌸","✨"][Math.floor(Math.random()*5)];
+
+h.style.position="fixed";
+
+h.style.left=Math.random()*100+"vw";
+
+h.style.bottom="-40px";
+
+h.style.fontSize=(20+Math.random()*30)+"px";
+
+h.style.animation="fly 6s linear forwards";
+
+document.body.appendChild(h);
+
+setTimeout(()=>{
+
+h.remove();
+
+},6000);
+
+},300);
+
+}
+
+</script>
+
+<style>
+
+@keyframes fly{
+
+0%{
+
+transform:translateY(0) scale(.5);
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(-120vh) scale(2);
+
+opacity:0;
+
+}
+
+}
+
+</style>
+<!-- ==========================
+ PREMIUM EFFECTS
+========================== -->
+
+<style>
+
+.petal{
+position:fixed;
+top:-60px;
+pointer-events:none;
+font-size:24px;
+animation:petalFall linear forwards;
+z-index:999;
+}
+
+@keyframes petalFall{
+
+0%{
+transform:translateY(-50px) rotate(0deg);
+opacity:1;
+}
+
+100%{
+transform:translateY(110vh) rotate(720deg);
+opacity:0;
+}
+
+}
+
+.firework{
+position:fixed;
+width:10px;
+height:10px;
+border-radius:50%;
+background:white;
+pointer-events:none;
+animation:boom 1s ease-out forwards;
+}
+
+@keyframes boom{
+
+0%{
+transform:scale(.2);
+opacity:1;
+}
+
+100%{
+transform:scale(18);
+opacity:0;
+}
+
+}
+
+.typewriter{
+
+overflow:hidden;
+
+white-space:nowrap;
+
+border-right:3px solid white;
+
+animation:typing 5s steps(45,end),blink .7s infinite;
+
+}
+
+@keyframes typing{
+
+from{width:0}
+
+to{width:100%}
+
+}
+
+@keyframes blink{
+
+50%{
+border-color:transparent;
+}
+
+}
+
+</style>
+
+<script>
+
+/* Rose Petals */
+
+setInterval(()=>{
+
+let petal=document.createElement("div");
+
+petal.className="petal";
+
+petal.innerHTML=["🌹","🌸","💮","🌺"][Math.floor(Math.random()*4)];
+
+petal.style.left=Math.random()*100+"vw";
+
+petal.style.animationDuration=(5+Math.random()*5)+"s";
+
+petal.style.fontSize=(20+Math.random()*18)+"px";
+
+document.body.appendChild(petal);
+
+setTimeout(()=>{
+
+petal.remove();
+
+},10000);
+
+},450);
+
+
+/* Fireworks */
+
+function fireworks(){
+
+for(let i=0;i<40;i++){
+
+let f=document.createElement("div");
+
+f.className="firework";
+
+f.style.left=(40+Math.random()*20)+"vw";
+
+f.style.top=(20+Math.random()*30)+"vh";
+
+f.style.background=`hsl(${Math.random()*360},100%,60%)`;
+
+document.body.appendChild(f);
+
+setTimeout(()=>{
+
+f.remove();
+
+},1000);
+
+}
+
+}
+
+
+/* Ending */
+
+function showEnding(){
+
+fireworks();
+
+setTimeout(()=>{
+
+document.body.innerHTML=`
+
+<div style="
+
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+flex-direction:column;
+
+background:linear-gradient(135deg,#ff5f8d,#ff9ec4);
+
+color:white;
+
+text-align:center;
+
+padding:20px;
+
+">
+
+<h1 class="typewriter">
+
+❤️ Happy Friendship Day Cutie ❤️
+
+</h1>
+
+<h2 style="margin-top:40px;">
+
+Manii ❤️ Cutie
+
+</h2>
+
+<p style="
+
+margin-top:30px;
+
+font-size:20px;
+
+line-height:1.8;
+
+max-width:650px;
+
+">
+
+Dost bahut aaye...
+
+Bahut gaye...
+
+Lekin tumhare jaisa koi nahi mila. ❤️
+
+Thank you for every smile...
+
+Every fight...
+
+Every support...
+
+Aur meri life mein rehne ke liye. 🫶
+
+</p>
+
+<h2 style="margin-top:40px;">
+
+Forever Friends ♾️
+
+</h2>
+
+<p style="margin-top:15px;">
+
+Unlimited teasing ❤️
+
+Unlimited care 🤍
+
+Lifetime friendship 🌸
+
+</p>
+
+</div>
+
+`;
+
+createHearts();
+
+},1200);
+
+}
+
+
+/* Hidden Secret */
+
+let tap=0;
+
+document.addEventListener("click",()=>{
+
+tap++;
+
+if(tap==7){
+
+alert("😂 Secret Unlocked!\n\nCongratulations Cutie ❤️\n\nYou are officially Manii's VIP Best Friend 👑🫶");
+
+tap=0;
+
+}
+
+});
+
+</script>
+
+</body>
+
+</html>
